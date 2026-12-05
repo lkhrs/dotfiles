@@ -130,6 +130,11 @@
     "axes": {},
   },
   "agent": {
+    "commit_message_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6-luna",
+      "enable_thinking": false
+    },
     "threads_sidebar": {
       "position": "left",
     },
