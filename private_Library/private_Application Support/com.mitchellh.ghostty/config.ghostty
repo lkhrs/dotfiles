@@ -1,10 +1,9 @@
 theme = light:Catppuccin Latte, dark:Catppuccin Macchiato
-shell-integration-features = no-cursor
+shell-integration-features = no-cursor,ssh-terminfo
 cursor-style = block
 cursor-style-blink = false
 mouse-hide-while-typing = true
 minimum-contrast = 1.1
-term = xterm-256color
 font-size = 13
 font-thicken = false
 confirm-close-surface = false
