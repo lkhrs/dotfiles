@@ -7,7 +7,13 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
-  "buffer_font_size": 13.0,
+  "use_display_p3": true,
+  "helix_mode": false,
+  "markdown_preview": {
+    "limit_content_width": false,
+  },
+  "buffer_font_size": 13,
+  "ui_font_family": ".SystemUIFont",
   "buffer_font_family": "JetBrains Mono",
   "diff_view_style": "unified",
   "cli_default_open_behavior": "new_window",
@@ -48,23 +54,24 @@
       "type": "registry",
       "default_config_options": {
         "mode": "agent",
-        "reasoning_effort": "medium",
-        "model": "gpt-5.6-terra",
+        "reasoning_effort": "low",
+        "model": "gpt-6.2-sol",
       },
     },
   },
   "scroll_beyond_last_line": "off",
   "git_panel": {
+    "group_by": "staging",
     "show_count_badge": true,
     "file_icons": true,
     "collapse_untracked_diff": true,
     "dock": "right",
-    "tree_view": false,
+    "tree_view": true,
   },
   "toolbar": {
     "code_actions": true,
   },
-  "snippet_sort_order": "top",
+  "snippet_sort_order": "inline",
   "show_signature_help_after_edits": true,
   "auto_signature_help": true,
   "project_panel": {
@@ -85,10 +92,9 @@
   },
   "theme": {
     "mode": "system",
-    "light": "One Light",
-    "dark": "One Dark",
+    "light": "Catppuccin Frappé",
+    "dark": "Catppuccin Macchiato",
   },
-  "ui_font_family": ".SystemUIFont",
   "disable_ai": false,
   "inlay_hints": {
     "enabled": true,
@@ -123,37 +129,27 @@
     "axes": {},
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "left",
+    },
     "flexible": true,
     "play_sound_when_agent_done": "always",
-    "sidebar_side": "left",
     "dock": "left",
     "tool_permissions": {
       "default": "allow",
     },
-    "favorite_models": [
-      {
-        "provider": "openai-subscribed",
-        "model": "gpt-5.5",
-        "enable_thinking": true,
-        "effort": "medium",
-      },
-      {
-        "provider": "openai-subscribed",
-        "model": "gpt-5.4-mini",
-        "enable_thinking": true,
-        "effort": "medium",
-      },
-    ],
-    "default_profile": "write",
+    "favorite_models": [],
+    "default_profile": "ask",
     "default_model": {
-      "effort": "medium",
+      "effort": "low",
       "enable_thinking": true,
       "provider": "openai-subscribed",
-      "model": "gpt-5.5",
+      "model": "gpt-6.2-sol",
     },
   },
   "show_edit_predictions": true,
   "edit_predictions": {
+    "mode": "subtle",
     "allow_data_collection": "no",
     "provider": "copilot",
     "disabled_globs": [""],
@@ -170,7 +166,7 @@
     },
     "PHP": {
       "show_edit_predictions": true,
-      "language_servers": ["!phptools", "!intelephense", "..."],
+      "language_servers": ["!phptools", "!intelephense", "!phpactor", "..."],
     },
     "Caddyfile": {
       "format_on_save": "on",
