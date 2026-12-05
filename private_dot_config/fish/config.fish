@@ -49,8 +49,10 @@ fzf_configure_bindings --directory=\cf --git_log=\cl --git_status=\cs
 # status --is-interactive; and rbenv init - fish | source
 
 # pnpm
-set -gx PNPM_HOME ~/Library/pnpm
-fish_add_path "$PNPM_HOME"
+set -gx PNPM_HOME "$HOME/Library/pnpm"
+if not string match -q -- "$PNPM_HOME/bin" $PATH
+  set -gx PATH "$PNPM_HOME/bin" $PATH
+end
 # pnpm end
 # Go
 fish_add_path ~/go/bin
