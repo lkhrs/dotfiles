@@ -1,4 +1,4 @@
-theme = light:One Half Light, dark:One Half Dark
+theme = light:Catppuccin Latte, dark:Catppuccin Macchiato
 shell-integration-features = no-cursor
 cursor-style = block
 cursor-style-blink = false
@@ -13,4 +13,3 @@ window-padding-y = 0,8
 window-padding-balance = true
 macos-auto-secure-input = true
 macos-icon = official
-auto-update = off
